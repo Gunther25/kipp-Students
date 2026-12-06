@@ -4,12 +4,16 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
-
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:**  
+- **Modul Writing (05):** `05.01.01` (`K-W01`), `05.02.01` (`S-W01`), `05.03.01` (`P-W01`), `05.04.01` (`L/C-W01`)  
+- **Tautan PR & Validasi:** [PR #38 (`K-W01`)] (https://github.com/azral1962/kipp-triune-academic-commons/pull/38) — Status CI: **Lulus validasi otomatis** setelah sinkronisasi `ARTIFACT_REGISTER.csv` (menunggu *final approval* reviewer). `[Tambahkan tautan PR anggota tim lainnya]`.
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| **Review lintas tim** | **Reviewer:** Muhammad Rizqi Azhar (6 Desember 2026) pada **PR #38 (`K-W01`)**. <br>**Temuan:** (1) Rentang halaman rujukan primer Sollaci & Pereira (2004) belum tepat dan perlu dikoreksi ke halaman `364–367`; (2) Status pada *YAML frontmatter* belum sinkron dengan berkas `ARTIFACT_REGISTER.csv` sehingga memicu kegagalan skrip validasi CI. *(Catatan: Faiq juga telah menyelesaikan peer review timbal balik untuk artefak `K-W02`)*. <br>`[Tambahkan ringkasan review lintas tim untuk 05.02.01, 05.03.01, dan 05.04.01]`. | **Tindakan pada `K-W01`:** Memperbaiki rentang halaman sitasi Sollaci & Pereira (2004) menjadi `364–367` serta menyelaraskan metadata *YAML frontmatter* dengan `ARTIFACT_REGISTER.csv`. <br>**Hasil:** Skrip validasi CI pada **PR #38** berjalan bersih tanpa galat; siap untuk persetujuan akhir dan penggabungan (*merge*). <br>`[Isi tindakan & hasil revisi artefak anggota lain]`. | **Faiq Fadhlul Bahri (`18225033`)** — [PR #38] (https://github.com/azral1962/kipp-triune-academic-commons/pull/38) <br>`[Nathanael, Michelle, Grasella, Dimas — tautkan PR masing-masing]` |
+| **Uji pengguna di luar tim** | **Tugas uji:** Membaca modul `05.01.01` (`K-W01`) dan mengerjakan latihan identifikasi unsur klaim, bukti (*grounds*), serta pembenaran (*warrant*) berdasarkan model Toulmin. <br>**Peserta & temuan (minimal 2 pengguna di luar tim, identitas disamarkan):** <br>- *Pengguna 1 (Mahasiswa Non-Tim A):* `[Isi temuan, misal: mampu membedakan bagian IMRaD, tetapi masih tertukar antara definisi warrant dan backing]`. <br>- *Pengguna 2 (Mahasiswa Non-Tim B):* `[Isi temuan, misal: instruksi latihan jelas, namun membutuhkan satu contoh konkret paragraf pendek sebelum mengerjakan soal]`. <br>**Batas uji:** Sampel kecil (2–3 mahasiswa) pada satu topik bacaan; belum mengukur peningkatan kemampuan menulis ilmiah jangka panjang. | `[Isi revisi konkret berdasarkan hasil uji pengguna, misalnya: menambahkan contoh pemetaan klaim–bukti–warrant pada satu paragraf abstrak sebelum bagian latihan mandiri, serta memperjelas petunjuk soal agar tidak multitafsir]`. <br>**Hasil uji ulang (bila dilakukan):** `[Catat respons pengguna setelah revisi]`. | **Tim Writing (Modul 05):** Faiq, Nathanael, Michelle, Grasella, Dimas — `[Tautkan log catatan uji / commit revisi]` |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+### Sumber yang Diperiksa & Deklarasi Penggunaan AI
+
+- **Sumber primer yang diperiksa:**  
+  1. Sollaci, L. B., & Pereira, M.

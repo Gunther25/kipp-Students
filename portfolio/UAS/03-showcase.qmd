@@ -4,7 +4,22 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Tautan artefak/katalog dan bahan atau bukti showcase:**  
+- **Katalog & Artefak Tema Writing (Modul 05):**  
+  - `05.01.01` (`K-W01` — Struktur Karya Ilmiah dan Argumentasi): `[Tautkan URL halaman ter-render / PR #38 di repo resmi Triune]`  
+  - `05.02.01` (`S-W01`), `05.03.01` (`P-W01`), `05.04.01` (`L/C-W01`): `[Tautkan URL halaman/PR artefak rekan tim]`  
+- **Bahan & Bukti Showcase:** `[Tautkan dek presentasi / rekaman demo / dokumentasi sesi showcase kelas]`  
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+---
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+## 1. Kebutuhan Pengguna, Peragaan Artefak, dan Hasil
+
+- **Kebutuhan Pengguna (*User Need*):** Mahasiswa sering menyusun karya ilmiah secara terpisah-pisah antarbagian tanpa benang merah argumen yang jelas, serta kerap menyamakan opini atau kutipan mentah sebagai bukti yang cukup untuk mendukung klaim.
+- **Peragaan Penggunaan Artefak (*Live Walkthrough*):**  
+  Dalam sesi *showcase*, tim memperagakan alur belajar terpadu pada tema **Writing (Modul 05)** secara berurutan:
+  1. Memahami kerangka IMRaD dan komponen argumen Toulmin (*Claim, Grounds, Warrant, Backing*) melalui artefak pengetahuan **`05.01.01` (`K-W01`)** beserta peta miskonsepsi umum.
+  2. Menerapkan teknik penyusunan paragraf dan penulisan terstruktur pada **`05.02.01` (`S-W01`)**.
+  3. Mengerjakan latihan identifikasi klaim–bukti dan evaluasi rubrik pada **`05.03.01` (`P-W01`)** serta membedah studi kasus pada **`05.04.01` (`L/C-W01`)**.
+- **Hasil Uji, Perubahan, Dampak, dan Keterbatasan:**  
+  - **Hasil uji & perubahan:** Berdasarkan *peer review* lintas tim (koreksi rentang halaman Sollaci & Pereira, 2004 ke `364–367` serta sinkronisasi `ARTIFACT_REGISTER.csv` pada PR #38) dan uji baca pengguna di luar tim, artefak diperbarui dengan contoh konkret pemetaan klaim–bukti serta lolos validasi CI otomatis.  
+  - **Dampak:** Pengguna uji mampu mengidentifikasi komponen argumen secara lebih sistemat

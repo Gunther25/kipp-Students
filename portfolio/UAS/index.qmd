@@ -1,12 +1,20 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Sedang dikerjakan"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
-
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:**  
+- **Tema & Modul:** Writing (Modul 05 — *Triune Academic Commons*)  
+- **Anggota Tim, NIM & Pembagian Artefak:**  
+  1. Faiq Fadhlul Bahri — `18225033` (Tipe `K` / `05.01.01` — `K-W01`)  
+  2. Nathanael Louis Cahyono — `18225015` (Tipe `S` / `05.02.01`)  
+  3. Michelle Nataneilla — `18225071` (Tipe `P` / `05.03.01`)  
+  4. Grasella — `18225079` (Tipe `L/C` / `05.04.01`)  
+  5. Dimas Nurizki Falah — `18225055` (Tipe `C` / `05.04.01`)    
+- **Repo Resmi:** https://github.com/azral1962/kipp-triune-academic-commons.git  
+- **Periode & Status:** Desember 2026 — Sedang dikerjakan  
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)

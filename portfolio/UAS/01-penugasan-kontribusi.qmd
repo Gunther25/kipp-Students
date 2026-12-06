@@ -4,11 +4,17 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
-
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:**  
+- **Tema & Modul:** Writing (Modul 05 — *Triune Academic Commons*)  
+- **Anggota Tim Aktif:** Faiq Fadhlul Bahri (`18225033`), Nathanael Louis Cahyono (`18225015`), Michelle Nataneilla (`18225071`), Grasella (`18225079`), dan Dimas Nurizki Falah (`18225055`)  
+- **Periode:** Desember 2026  
+- **Tautan Repo Resmi:** `[Tautkan URL repositori resmi kipp-triune-academic-commons]`  
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| **05.01.01 (`K-W01`)** — Struktur Karya Ilmiah dan Argumentasi *(Knowledge)* | Calon pengguna (mahasiswa) sering menyusun tulisan akademik tanpa kerangka argumen yang utuh dan mencampuradukkan klaim dengan bukti. Dibutuhkan panduan struktur IMRaD, model argumentasi Toulmin, pemetaan miskonsepsi, dan latihan identifikasi argumen berbasis sumber terverifikasi. *(Ringkasan bukti discovery dari 3 calon pengguna disamarkan: [User A, User B, User C])*. | **Faiq Fadhlul Bahri (`18225033`)** — Penulis konsep inti, pemetaan miskonsepsi, latihan analisis argumen, serta pelaksana revisi sitasi & sinkronisasi metadata CI. | [Issue #...](https://github.com/...) · [PR #38](https://github.com/...) | **In Review (Menunggu Final Approval)** — Revisi halaman sitasi Sollaci & Pereira (2004) dan sinkronisasi `ARTIFACT_REGISTER.csv` selesai; validasi CI lulus. |
+| **05.02.01 (`S-W01`)** — [Judul Artefak *Skill*] | [Ringkas kebutuhan pengguna terkait keterampilan penulisan ilmiah berdasarkan hasil discovery tim]. | **Nathanael Louis Cahyono (`18225015`)** — [Peran spesifik pada penyusunan panduan langkah/keterampilan]. | [Issue #...](https://github.com/...) · [PR #...](https://github.com/...) | [Isi status PR: Open / In Review / Merged] |
+| **05.03.01 (`P-W01`)** — [Judul Artefak *Practice*] | [Ringkas kebutuhan pengguna terkait latihan praktik penulisan ilmiah berdasarkan hasil discovery tim]. | **Michelle Nataneilla (`18225071`)** — [Peran spesifik pada penyusunan skenario latihan & rubrik praktik]. | [Issue #...](https://github.com/...) · [PR #...](https://github.com/...) | [Isi status PR: Open / In Review / Merged] |
+| **05.04.01 (`L/C-W01`)** — [Judul Artefak *Learning / Case*] | [Ringkas kebutuhan pengguna terkait studi kasus penulisan ilmiah berdasarkan hasil discovery tim]. | **Grasella (`18225079`)** & **Dimas Nurizki Falah (`18225055`)** — [Pembagian peran masing-masing pada studi kasus/materi]. | [Issue #...](https://github.com/...) · [PR #...](https://github.com/...) | [Isi status PR: Open / In Review / Merged] |
 
 Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.

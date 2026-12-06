@@ -268,8 +268,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#sumber-yang-diperiksa-deklarasi-penggunaan-ai" id="toc-sumber-yang-diperiksa-deklarasi-penggunaan-ai" class="nav-link active" data-scroll-target="#sumber-yang-diperiksa-deklarasi-penggunaan-ai">Sumber yang Diperiksa &amp; Deklarasi Penggunaan AI</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,7 +300,9 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong><br>
+- <strong>Modul Writing (05):</strong> <code>05.01.01</code> (<code>K-W01</code>), <code>05.02.01</code> (<code>S-W01</code>), <code>05.03.01</code> (<code>P-W01</code>), <code>05.04.01</code> (<code>L/C-W01</code>)<br>
+- <strong>Tautan PR &amp; Validasi:</strong> [PR #38 (<code>K-W01</code>)] (https://github.com/azral1962/kipp-triune-academic-commons/pull/38) — Status CI: <strong>Lulus validasi otomatis</strong> setelah sinkronisasi <code>ARTIFACT_REGISTER.csv</code> (menunggu <em>final approval</em> reviewer). <code>[Tambahkan tautan PR anggota tim lainnya]</code>.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 25%">
@@ -312,22 +320,30 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Review lintas tim</strong></td>
+<td><strong>Reviewer:</strong> Muhammad Rizqi Azhar (6 Desember 2026) pada <strong>PR #38 (<code>K-W01</code>)</strong>. <br><strong>Temuan:</strong> (1) Rentang halaman rujukan primer Sollaci &amp; Pereira (2004) belum tepat dan perlu dikoreksi ke halaman <code>364–367</code>; (2) Status pada <em>YAML frontmatter</em> belum sinkron dengan berkas <code>ARTIFACT_REGISTER.csv</code> sehingga memicu kegagalan skrip validasi CI. <em>(Catatan: Faiq juga telah menyelesaikan peer review timbal balik untuk artefak <code>K-W02</code>)</em>. <br><code>[Tambahkan ringkasan review lintas tim untuk 05.02.01, 05.03.01, dan 05.04.01]</code>.</td>
+<td><strong>Tindakan pada <code>K-W01</code>:</strong> Memperbaiki rentang halaman sitasi Sollaci &amp; Pereira (2004) menjadi <code>364–367</code> serta menyelaraskan metadata <em>YAML frontmatter</em> dengan <code>ARTIFACT_REGISTER.csv</code>. <br><strong>Hasil:</strong> Skrip validasi CI pada <strong>PR #38</strong> berjalan bersih tanpa galat; siap untuk persetujuan akhir dan penggabungan (<em>merge</em>). <br><code>[Isi tindakan &amp; hasil revisi artefak anggota lain]</code>.</td>
+<td><strong>Faiq Fadhlul Bahri (<code>18225033</code>)</strong> — [PR #38] (https://github.com/azral1962/kipp-triune-academic-commons/pull/38) <br><code>[Nathanael, Michelle, Grasella, Dimas — tautkan PR masing-masing]</code></td>
 </tr>
 <tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td><strong>Uji pengguna di luar tim</strong></td>
+<td><strong>Tugas uji:</strong> Membaca modul <code>05.01.01</code> (<code>K-W01</code>) dan mengerjakan latihan identifikasi unsur klaim, bukti (<em>grounds</em>), serta pembenaran (<em>warrant</em>) berdasarkan model Toulmin. <br><strong>Peserta &amp; temuan (minimal 2 pengguna di luar tim, identitas disamarkan):</strong> <br>- <em>Pengguna 1 (Mahasiswa Non-Tim A):</em> <code>[Isi temuan, misal: mampu membedakan bagian IMRaD, tetapi masih tertukar antara definisi warrant dan backing]</code>. <br>- <em>Pengguna 2 (Mahasiswa Non-Tim B):</em> <code>[Isi temuan, misal: instruksi latihan jelas, namun membutuhkan satu contoh konkret paragraf pendek sebelum mengerjakan soal]</code>. <br><strong>Batas uji:</strong> Sampel kecil (2–3 mahasiswa) pada satu topik bacaan; belum mengukur peningkatan kemampuan menulis ilmiah jangka panjang.</td>
+<td><code>[Isi revisi konkret berdasarkan hasil uji pengguna, misalnya: menambahkan contoh pemetaan klaim–bukti–warrant pada satu paragraf abstrak sebelum bagian latihan mandiri, serta memperjelas petunjuk soal agar tidak multitafsir]</code>. <br><strong>Hasil uji ulang (bila dilakukan):</strong> <code>[Catat respons pengguna setelah revisi]</code>.</td>
+<td><strong>Tim Writing (Modul 05):</strong> Faiq, Nathanael, Michelle, Grasella, Dimas — <code>[Tautkan log catatan uji / commit revisi]</code></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="sumber-yang-diperiksa-deklarasi-penggunaan-ai" class="level3">
+<h3 class="anchored" data-anchor-id="sumber-yang-diperiksa-deklarasi-penggunaan-ai">Sumber yang Diperiksa &amp; Deklarasi Penggunaan AI</h3>
+<ul>
+<li><strong>Sumber primer yang diperiksa:</strong>
+<ol type="1">
+<li>Sollaci, L. B., &amp; Pereira, M.</li>
+</ol></li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
