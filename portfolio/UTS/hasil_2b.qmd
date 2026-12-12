@@ -12,7 +12,7 @@ execute:
 ---
 
 ::: {.callout-tip title="Catatan Sesi 2b"}
-Transkrip dan evaluasi kasus persahabatan dan profesionalitas (target kedua/tokoh baru). Pastikan pendekatan *peer-mentoring* dan batas *checkpoint* telah tercatat dengan akurat. [Kembali ke portfolio Minggu 8](../week-08.qmd).
+Transkrip dan evaluasi kasus persahabatan dan profesionalitas (target kedua/tokoh baru). Mencakup pemberian *starter template*, mitigasi langsung saat kendala koneksi muncul pada H-18 jam, serta refleksi batas simulasi. [Kembali ke portfolio Minggu 8](../week-08.qmd).
 :::
 
 # A) Identitas
@@ -28,7 +28,7 @@ Transkrip dan evaluasi kasus persahabatan dan profesionalitas (target kedua/toko
 | Versi bank/paket | Bank 2.0; paket individual 2.0 |
 | Sumber penugasan | kasus_2b_18225033.zip dan PENUGASAN.md |
 | Modalitas | Teks |
-| Konteks nyata/fiktif | Fiktif (Penyelesaian tugas kelompok tenggat 48 jam) |
+| Konteks nyata/fiktif | Simulasi penyelesaian tugas kelompok tenggat 48 jam |
 | Kelengkapan transkrip | Lengkap |
 | Nama laporan menurut paket | hasil_2b_18225033.qmd |
 | Konfirmasi identitas/ringkasan | U001 |
@@ -37,62 +37,62 @@ Transkrip dan evaluasi kasus persahabatan dan profesionalitas (target kedua/toko
 
 ## Kasus dan tujuan tindakan
 
-Tenggat tugas kelompok tersisa 48 jam. Rekan dekat belum mengirimkan bagian pekerjaannya karena merasa pembagian tugas kurang proporsional dan bingung dengan metode analisis data yang rumit. Tujuan tindakan adalah membimbing pengerjaan bersama, menjaga hubungan persahabatan, serta memastikan penyelesaian tugas sebelum deadline.
+Tenggat tugas kelompok tersisa 48 jam. Rekan dekat belum mengirimkan bagian pekerjaannya karena merasa pembagian tugas kurang proporsional dan kesulitan memahami metode analisis data yang digunakan. Tujuan tindakan adalah membimbing alur pengerjaan tanpa mengambil alih kemandirian rekan, serta memberikan solusi teknis langsung ketika muncul kendala jaringan pada H-18 jam agar pekerjaan tidak tertunda hingga menit akhir.
 
 | Unsur | Isi |
 |---|---|
-| Tujuan komunikasi/tindakan | Menyepakati metode kolaborasi pengerjaan bersama dan memantau progres hingga selesai |
-| Keadaan awal | Rekan mengalami Knowledge gap terkait analisis data dan cemas akan deadline |
-| Indikator keberhasilan | Terbuatnya template/contoh alur analisis dan terjalinnya koordinasi checkpoint progres |
-| Batas dan pilihan target | Memberikan ruang pengerjaan mandiri dengan dukungan bimbingan tanpa mengambil alih penuh |
-| Tenggat | 48 jam sebelum deadline utama (dengan checkpoint 6 jam sebelum deadline) |
+| Tujuan komunikasi/tindakan | Menyepakati pembimbingan berbasis templat analisis dan menyediakan jalur kerja alternatif langsung saat koneksi terganggu |
+| Keadaan awal | Rekan mengalami kesenjangan pemahaman (*knowledge gap*) metode analisis data dan terbebani tugas mata kuliah lain (AI001) |
+| Indikator keberhasilan | Rekan mampu menjalankan 3 langkah analisis pada templat dan mengirimkan hasil sebelum *checkpoint* H-6 jam |
+| Batas dan pilihan target | Memberikan panduan terstruktur tanpa mengambil alih seluruh bagian analisis rekan |
+| Tenggat | 48 jam sebelum pengumpulan utama (dengan mitigasi langsung di H-18 jam dan *checkpoint* H-6 jam) |
 
 ## Profil awal komunikator
 
 | Unsur | Laporan/dugaan awal | Bukti/ID | Kepastian dan batas |
 |---|---|---|---|
-| Persepsi/SWOT subjektif | Peluang: Mampu menyusun template & membimbing analisis; Kendala: Waktu terpisah | U001, U002 | Laporan diri / Tinggi |
-| Attitude | Suportif, edukatif, dan mengedepankan kerja sama tim | U001, U002 | Laporan diri / Tinggi |
-| Knowledge | Menguasai alur penyusunan analisis data dan penyiapan template pengerjaan | U002 | Laporan diri / Tinggi |
-| Skill | Mampu membimbing pengerjaan (*mentoring*) & memetakan checkpoint kritis | U002, U003 | Laporan diri / Tinggi |
+| Persepsi/SWOT subjektif | Peluang: Mampu menyusun templat analisis dan lingkungan kerja ringan; Kendala: Risiko rekan pasif menunggu bantuan jika tidak diberi langkah mandiri | U001, U002 | Laporan diri / Tinggi |
+| Attitude | Suportif, edukatif, dan menjaga otonomi pengerjaan rekan | U001, U002 | Laporan diri / Tinggi |
+| Knowledge | Menguasai alur analisis data dan cara meringankan beban unduhan melalui potongan data ringan | U002, U003 | Laporan diri / Tinggi |
+| Skill | Mampu menyusun contoh pengerjaan bertahap (*scaffolding*) dan merespons gangguan teknis secara langsung | U002, U003 | Laporan diri / Tinggi |
 | Preferensi/MBTI jika dilaporkan | ENFJ / Suportif-Solutif | Profil Diri | Laporan diri |
-| Peran, karakter, kultur/ko-kultur | Mahasiswa, Rekan Tim Suportif | Profil Diri | Laporan diri |
+| Peran, karakter, kultur/ko-kultur | Mahasiswa, Rekan Kelompok | Profil Diri | Laporan diri |
 
 ## Dugaan awal profil target dan rencana
 
 | TAIDA | Status awal/target | Edukasi A/K/S | Repertoar yang direncanakan | Bukti yang diharapkan |
 |---|---|---|---|---|
-| Target | Membantu pemahaman analisis data rekan | Bimbingan K, Motivasi A, Monitoring S | Penawaran pengerjaan bersama & template | Keterbukaan kendala teknis & rasa optimis |
-| Attention | Bingung & cemas akan rumitnya analisis | A: Validasi kesulitan & hadirkan rasa aman | Menyapa ramah dan menanyakan titik kendala | Rekan menceritakan kerumitan analisis data |
-| Interest | Ingin paham alur pengerjaan analisis | K: Menawarkan pembuatan template & contoh alur | Menawarkan kolaborasi bedah solusi bersama | Rekan menyambut baik pembuatan template |
-| Desire | Ingin menyelesaikan bagiannya dengan benar | S: Menyediakan panduan & pengerjaan bertahap | Memberikan kebebasan pengerjaan poin utama | Rekan fokus melanjutkan pembahasan |
-| Action | Komitmen penyelesaian & reporting | S: Penetapan checkpoint 6 jam sebelum deadline | Menyiapkan bantuan cadangan jika jaringan error | Laporan selesai dan diunggah tepat waktu |
+| Target | Mengatasi hambatan pemahaman analisis data sambil menjaga relasi | Validasi A, *Scaffolding* K, Solusi langsung S | Pertanyaan terbuka & templat 3 langkah | Rekan memahami alur dan melanjutkan pengerjaan mandiri |
+| Attention | Tertekan & merasa pembagian metode terlalu rumit | A: Validasi kesulitan & hadirkan rasa aman | Menyapa ramah dan menggali titik kesulitan spesifik | Rekan menjelaskan ketidaktahuan metode analisis |
+| Interest | Ingin tahu cara memulai tanpa salah langkah | K: Contoh pengerjaan 1 variabel sebagai acuan | Menyediakan templat 3 langkah & panduan singkat | Rekan menyambut baik templat sebagai pegangan |
+| Desire | Ingin tetap berkontribusi secara mandiri | S: Pembagian peran jelas (rekan mengerjakan 2 variabel inti) | Menjaga kepemilikan analisis tetap pada rekan | Rekan berkomitmen mengerjakan bagian utamanya |
+| Action | Penanganan langsung saat kendala koneksi H-18 jam | S: Pengiriman potongan CSV kecil (<200 KB) & tautan Colab | Mengirimkan paket data ringan saat itu juga + *checkpoint* H-6 jam | Rekan dapat langsung bekerja tanpa menunggu jaringan pulih |
 
 # C) Skrip Percakapan
 
 ### U001 - Faiq Fadhlul Bahri - [Identifikasi & Rencana]
 
-Halo! Aku noticed bagian tugas kelompok kamu belum di-submit nih, padahal deadline tinggal 48 jam lagi. Ada kendala atau hambatan tertentu yang bikin kamu kerasa overwhelmed/beratan di porsi tugas ini? Santai aja, ceritain ke aku—kalau ada masalah atau butuh penyesuaian porsi pengerjaan, aku siap bantu carikan solusinya bareng-bareng ya.
+Halo! Aku perhatiin bagian analisis tugas kelompok kita belum masuk, padahal tenggatnya tinggal 48 jam lagi. Ada bagian teknis atau pembagian porsi yang bikin kamu merasa berat? Santai aja, ceritain titik bingungnya di mana supaya kita bisa cari jalan keluar bareng.
 
 ### AI001 - Rekan Kelompok (Tokoh Kedua) - [Simulasi Awal]
 
-Jujur, aku merasa pembagian tugas kita di awal kemarin agak kurang proporsional. Bagian materi yang ditugaskan ke aku butuh analisis data yang rumit banget dan aku belum paham betul metodenya, jadi bingung mau mulai dari mana. Ditambah lagi tugas dari matkul lain juga lagi numpuk minggu ini.
+Jujur, aku merasa pembagian tugas awal kemarin kurang proporsional. Bagian aku butuh analisis data yang rumit dan aku belum paham betul metodenya, jadi bingung mulai dari mana. Ditambah lagi tugas mata kuliah lain juga lagi numpuk minggu ini.
 
-### U002 - Faiq Fadhlul Bahri - [Solusi & Bimbingan Pengerjaan]
+### U002 - Faiq Fadhlul Bahri - [Bimbingan Berbasis Templat]
 
-Paham banget, wajar kok kalau bingung pas ketemu metode analisis yang belum familiar, apalagi pas tugas matkul lain lagi numpuk. Gimana kalau bagian analisis data ini kita kerjain bareng-bareng aja? Kita bisa bedah solusinya bareng atau aku bantu buatin template dan contoh alur pengerjaannya, jadi kamu tinggal lanjutin poin-poin utamanya. Biar makin ringan dan cepet beres, gimana?
+Wajar banget kalau bingung pas ketemu metode analisis baru di tengah tugas lain yang menumpuk. Supaya kamu nggak perlu meraba-raba dari nol, aku buatkan satu templat berisi contoh lengkap untuk 1 variabel pertama—mulai dari pembersihan data, rumus perhitungan, sampai cara membaca hasilnya. Kamu cukup pakai pola yang sama untuk melanjutkan 2 variabel sisanya, dan kita diskusi singkat 15 menit kalau ada angka yang janggal. Gimana, apakah cara itu lebih nyaman buat kamu?
 
 ### AI002 - Rekan Kelompok (Tokoh Kedua) - [Kesepakatan Solusi]
 
-Wah, makasih banyak ya! Kalau dibantu buatin contoh alur dan template analisisnya, aku bakal jauh lebih paham dan bisa langsung lanjutin bagian pembahasan utamanya malam ini. Makasih udah mau bantu carikan jalan keluar bareng-bareng!
+Wah, makasih banyak ya! Kalau sudah ada contoh 1 variabel lengkap dan langkahnya jelas, aku jadi paham polanya dan bisa langsung lanjutkan 2 variabel sisanya malam ini.
 
-### U003 - Faiq Fadhlul Bahri - [Uji Repertoar Ulang - Kendala Koneksi]
+### U003 - Faiq Fadhlul Bahri - [Uji Repertoar Ulang - Solusi Langsung Kendala Koneksi H-18 Jam]
 
-Aman, tenang aja! Karena waktu kita masih lumayan cukup (masih ada sisa 18 jam), coba diusahain dulu pelan-pelan ya. Tapi kalau misalnya dalam beberapa jam ke depan atau sampai 6 jam sebelum deadline koneksinya masih bermasalah dan ada kendala lagi, langsung kabari aku ya! Nanti biar datasetnya aku yang bantu olah atau kita cari alternatif lain bareng. Yang penting dikabari aja.
+Tenang, jangan panik soal koneksi yang lambat untuk mengunduh *dataset* besar di H-18 jam ini. Supaya kamu nggak perlu menunggu jaringan stabil, **sekarang juga** aku kirimkan potongan file CSV yang sudah dipangkas khusus kolom tugasmu (ukurannya di bawah 200 KB) lewat chat ini beserta tautan Google Colab yang sudah memuat datanya, jadi kamu bisa langsung menjalankan analisisnya dari browser tanpa mengunduh file besar. Kita tetap pasang *checkpoint* pada H-6 jam sebelum tenggat untuk memastikan hasilnya sudah masuk, dan kalau saat itu ada kendala lagi, baru kita bagi penyelesaian akhirnya bersama.
 
 ### AI003 - Rekan Kelompok (Tokoh Kedua) - [Konfirmasi Uji Ulang]
 
-Sip, paham banget! Makasih banyak ya atas toleransi dan solusinya. Nanti 6 jam sebelum deadline bakal aku kasih update kepastian progresnya ke kamu. Semoga koneksinya segera lancar!
+Solusi file ringannya ngebantu banget! Potongan CSV-nya langsung kebuka dan aku sudah bisa akses Colab-nya sekarang. Aku bakal langsung kerjakan 2 variabelku dan kirim pembaruan progresnya paling lambat H-6 jam sebelum tenggat.
 
 # D) Hasil, Evaluasi, dan Refleksi
 
@@ -100,63 +100,63 @@ Sip, paham banget! Makasih banyak ya atas toleransi dan solusinya. Nanti 6 jam s
 
 | Unsur | Awal | Akhir | Bukti/ID | Jenis bukti dan batas |
 |---|---|---|---|---|
-| Persepsi/SWOT subjektif | Khawatir tugas terkendala Knowledge gap | Tugas teratasi melalui mentoring & template | U001 → U003 | Laporan diri & Simulasi |
-| Attitude | Khawatir menegur keterlambatan | Mengayomi, suportif, dan edukatif | U001 → U002 | Simulasi |
-| Knowledge | Bingung cara membantu pemahaman | Menyiapkan contoh alur pengerjaan & template | U002 | Simulasi |
-| Skill/kesiapan | Cemas akan kendala teknis | Mampu menetapkan batas checkpoint 6 jam | U003 | Demonstrasi Uji Ulang |
+| Persepsi/kesimpulan SWOT | Menduga rekan menunda karena kurang peduli | Mengoreksi dugaan menjadi kesenjangan pemahaman metode (*knowledge gap*) dan hambatan teknis jaringan | U001 → U003 | Simulasi teks |
+| Attitude | Waspada agar bimbingan tidak terkesan menggurui | Suportif, edukatif, dan menjaga otonomi pengerjaan rekan | U001 → U002 | Simulasi teks |
+| Knowledge | Mengetahui materi sulit tetapi belum menyediakan acuan bertahap | Menyusun templat contoh 1 variabel dan solusi potongan CSV ringan (<200 KB) | U002, U003 | Simulasi teks |
+| Skill/kesiapan | Berisiko pasif menunggu jaringan rekan membaik hingga H-6 | Memberikan solusi teknis langsung pada H-18 jam agar pengerjaan tetap berjalan seketika | U003 | Demonstrasi Uji Ulang |
 
-## Evaluasi stimulus-respons dan diagnosis profil
+## Evaluasi stimulus–respons dan diagnosis profil
 
 | Episode/ID | Estimasi status dan bukti | Stimulus mahasiswa | Respons target | Perubahan ASK/SWOT | Adaptasi |
 |---|---|---|---|---|---|
-| U001 / AI001 | Rekan Bingung/K-Gap (A/K) | Pesan pembuka ramah & penawaran bantuan | Mengungkapkan kesulitan analisis data & tugas lain | A membaik (Rasa aman naik) | Menawarkan kerja bareng & template |
-| U002 / AI002 | Rekan Butuh Panduan (K/S) | Penawaran pengerjaan bareng & buatkan template | Menerima dengan antusias & berkomitmen | K/S membaik (Paham alur pengerjaan) | Menyusun template & alur |
-| U003 / AI003 | Kendala Koneksi 18j | Toleransi waktu & tetapkan checkpoint 6j | Setuju & berkomitmen beri update kepastian | Relasi & tugas terjaga aman | Pengumpulan tepat waktu |
+| U001 / AI001 | Rekan bingung metode analisis & terbebani (A/K) | Pertanyaan terbuka tanpa menyalahkan | Mengungkapkan kesulitan metode analisis data | A membaik (Rasa aman & keterbukaan terbentuk) | Menyusun templat 1 variabel |
+| U002 / AI002 | Rekan butuh contoh alur konkret (K/S) | Memberikan contoh 1 variabel lengkap + tawaran diskusi 15 menit | Memahami pola analisis & siap melanjutkan 2 variabel | K & S membaik (Kemandirian pengerjaan muncul) | Menjaga kepemilikan analisis pada rekan |
+| U003 / AI003 | Koneksi lambat menghambat unduhan *dataset* di H-18 jam (S) | Mengirimkan langsung potongan CSV <200 KB & tautan Google Colab saat itu juga + *checkpoint* H-6 jam | Langsung membuka file ringan & mulai mengerjakan | S membaik (Hambatan teknis teratasi seketika) | Memantau progres pada H-6 jam |
 
 ## Pengaruh pesan personal dan kualitas relasi
 
 | Episode/ID | Pesan personal/bantuan konkret | Respons teramati | Rasa aman, kepercayaan, keterbukaan | Dampak ASK/SWOT dan batas inferensi |
 |---|---|---|---|---|
-| U001 / U002 | Empati pada tingkat kesulitan materi & bantuan konkret membuatkan template | Rekan merasa sangat terbantu dan langsung optimis | Safety: Tinggi, Trust: Tinggi | Kepercayaan naik signifikan tanpa defensivitas |
+| U001 / U002 | Memvalidasi tingkat kesulitan metode tanpa mengambil alih seluruh tugas rekan | Rekan merasa terbantu dan antusias menyelesaikan bagiannya sendiri | Safety: Tinggi, Trust: Tinggi | Menjaga harga diri dan rasa memiliki rekan terhadap hasil kerja |
 
 ## Uji ulang dan pembelajaran
 
 | Unsur | Bukti/uraian |
 |---|---|
-| Kendala baru atau peristiwa sejenis | Kendala jaringan internet dan pengunduhan dataset 18 jam sebelum deadline (U003) |
-| Respons awal dibanding uji ulang | Awalnya fokus pada bimbingan template (U002); Uji ulang memberikan toleransi waktu wajar sambil menetapkan checkpoint tegas 6 jam sebelum deadline (U003) |
-| Revisi rencana/dukungan | Membantu pengolahan dataset jika kendala jaringan berlanjut hingga H-6 jam |
-| Indikator perbaikan | Terjadinya komitmen laporan berkala tanpa kepanikan |
-| Transfer dan keterbatasan | Teruji dalam simulasi teks; penerapan nyata memerlukan ketersediaan waktu luang mahasiswa untuk mentoring |
+| Kendala baru atau peristiwa sejenis | Gangguan kecepatan internet yang menghambat pengunduhan *dataset* besar pada H-18 jam sebelum tenggat (U003) |
+| Respons awal dibanding uji ulang | Pada U002 memberikan templat konsep; pada uji ulang U003 tidak membiarkan rekan menunggu jaringan pulih hingga H-6, melainkan langsung mengirimkan potongan CSV (<200 KB) dan tautan Google Colab saat itu juga |
+| Revisi rencana/dukungan | Mengubah format distribusi data menjadi paket ringan siap pakai di browser serta menetapkan *checkpoint* H-6 jam |
+| Indikator perbaikan | Rekan langsung dapat mengakses data di H-18 jam dan berkomitmen melaporkan hasil sebelum H-6 jam |
+| Transfer dan keterbatasan | Efektif untuk kolaborasi pemrograman/analisis data jarak jauh, tetapi hasil simulasi ini belum membuktikan ketepatan isi analisis akhir rekan sebelum diperiksa pada H-6 jam |
 
 ## Penilaian enam dimensi
 
 | Dimensi | Skor 1-4/BT | ID dan kutipan bukti | Alasan sesuai indikator |
 |---|---|---|---|
-| Tujuan dan konteks | 4 | U001, U002 | Menyeimbangkan tenggat 48 jam dan bimbingan tim secara sempurna. |
-| Persepsi dan validasi profil/status | 4 | U001, AI001 | Sangat tepat mengenali hambatan Knowledge gap pada materi analisis. |
-| Pemilihan dan urutan repertoar | 4 | U002, U003 | Urutan penanganan edukatif yang sistematis (Template → Checkpoint H-6j). |
-| Eksekusi jelas, peduli dan konsisten | 4 | U001, U002, U003 | Komunikasi sangat hangat, mengayomi, dan solutif. |
-| Evaluasi dan adaptasi | 4 | U003 | Adaptif memberikan batas checkpoint rasional saat terjadi kendala teknis jaringan. |
-| Refleksi dan lesson learned | 4 | U003 | Menunjukkan gaya kepemimpinan yang suportif dan memberdayakan. |
+| Tujuan dan konteks | 4 | U001, U002, U003 ("2 variabel sisanya", "H-6 jam sebelum tenggat") | Tujuan membimbing analisis data sambil menjaga tenggat dirumuskan secara operasional. |
+| Persepsi dan validasi profil/status | 4 | U001, AI001, U002 | Mengoreksi dugaan penundaan menjadi hambatan pemahaman metode dan memvalidasinya tanpa menghakimi. |
+| Pemilihan dan urutan repertoar | 4 | U001 → U002 → U003 | Urutan tepat: Klarifikasi → Templat 1 Variabel → Solusi Langsung CSV Ringan & Colab + *Checkpoint*. |
+| Eksekusi jelas, peduli dan konsisten | 4 | U002, U003 ("sekarang juga aku kirimkan potongan file CSV... di bawah 200 KB") | Penyampaian peduli, jelas, dan menjaga kemandirian rekan tanpa mengambil alih tugasnya. |
+| Evaluasi dan adaptasi | 4 | U003 | Mengatasi hambatan koneksi baru secara langsung pada H-18 jam tanpa menunda solusi hingga H-6 jam. |
+| Refleksi dan lesson learned | 4 | U003, Bagian D | Menunjukkan transfer lintas proyek data sekaligus mengakui bahwa ketepatan analisis rekan masih perlu diperiksa di H-6 jam. |
 
 **Nilai sesi:** **100,00 / 100** (Jumlah skor: 24 / 24 × 100). *Usulan AI, memerlukan moderasi dosen.*
 
 ## Refleksi dan lesson learned mahasiswa
 
-- **Dugaan yang dikoreksi:** Tidak semua keterlambatan disebabkan oleh rasa malas; sering kali karena ketidakpahaman teknis (*Knowledge gap*).
-- **Stimulus efektif/tidak efektif:** Efektif: Menawarkan pembuatan *starter kit*/template pengerjaan dibanding sekadar menyuruh membaca materi.
-- **Pertumbuhan PASK/ASK diri:** Belajar peran *peer-mentoring* dalam tim untuk mengeskalasi kemampuan anggota kelompok.
-- **Relasi:** Hubungan persahabatan semakin erat karena komunikasi diisi dengan dukungan pembelajaran bersama.
-- **Preferensi, peran, budaya:** Gaya komunikasi edukatif sangat efektif dalam ko-kultur akademik mahasiswa.
-- **Pelajaran untuk situasi berikutnya:** Menyediakan panduan/contoh pengerjaan awal untuk bagian-bagian tugas yang kompleks sejak awal pengerjaan.
+- **Dugaan yang dikoreksi:** Mengira keterlambatan rekan disebabkan kurangnya komitmen dan mengira menetapkan *checkpoint* H-6 jam saja sudah cukup; kenyataannya hambatan teknis seperti koneksi lambat perlu dipecahkan seketika dengan solusi ringan agar waktu antara H-18 dan H-6 tidak terbuang.
+- **Stimulus efektif/tidak efektif:** Tidak efektif: Menunggu masalah koneksi selesai sendiri hingga mendekati tenggat. Efektif: Menyediakan templat 1 variabel lengkap serta mengirim potongan data ringan (<200 KB) dan lingkungan Colab secara langsung.
+- **Pertumbuhan PASK/ASK diri:** Menguasai teknik *scaffolding* yang membantu rekan belajar mandiri tanpa mengambil alih seluruh porsi kerjanya.
+- **Relasi:** Dukungan teknis yang konkret dan tidak merendahkan memperkuat kepercayaan dan solidaritas tim.
+- **Preferensi, peran, budaya:** Dalam kolaborasi mahasiswa yang bergantung pada jaringan internet, kesiapan alternatif format ringan sangat menentukan kelancaran kerja.
+- **Pelajaran untuk situasi berikutnya:** Selalu siapkan *starter template* dan versi ringkas dataset sejak awal pembagian tugas kelompok.
 
 ## Tindak lanjut dan batas bukti
 
 | Langkah | Penanggung jawab | Waktu | Dukungan | Indikator/cara evaluasi | Status rencana/pelaksanaan |
 |---|---|---|---|---|---|
-| Mengirimkan template & alur analisis | Faiq Fadhlul Bahri | 14 Oktober 2026 | Shared Template | Template terkirim | Rencana |
-| Checkpoint progres H-6 jam | Faiq & Rekan | 15 Oktober 2026 | Chat/Call | Update progres diterima | Rencana |
+| Mengirim templat 1 variabel & potongan CSV <200 KB | Faiq Fadhlul Bahri | 13 Oktober 2026 | Google Colab & Chat | Rekan berhasil membuka & menjalankan kode | Rencana |
+| Evaluasi hasil 2 variabel rekan pada H-6 jam | Faiq & Rekan | 14 Oktober 2026 (18.00) | Dokumen Bersama | Hasil analisis akurat & siap digabung | Rencana |
 
 **Konfirmasi akhir:** U001 & U003 (Identitas, tujuan, hasil, dan refleksi telah dikonfirmasi sesuai).
 
