@@ -1,0 +1,151 @@
+---
+title: "Membangun Struktur Karya Ilmiah dan Argumentasi Terverifikasi: Panduan Praktis Berbasis Kerangka IMRaD dan Model Toulmin"
+subtitle: "Diseminasi Artefak Knowledge K-W01 (03.01.01) dalam KIPP Triune Academic Commons"
+author:
+  - name: "Faiq Fadhlul Bahri"
+    affiliations: "NIM 18225033 — Program Studi Sistem dan Teknologi Informasi, STEI ITB"
+date: "2026-12-12"
+format:
+  html:
+    toc: true
+    number-sections: true
+  pdf:
+    documentclass: article
+    papersize: a4
+    geometry:
+      - top=2.2cm
+      - bottom=2.2cm
+      - left=2.2cm
+      - right=2.2cm
+    fontsize: 10pt
+---
+
+## Abstrak {.unnumbered}
+
+Pemanfaatan kecerdasan artifisial (AI) generatif mempercepat penyusunan draf tulisan mahasiswa, tetapi sering menghasilkan paragraf yang fasih secara bahasa namun rapuh secara argumen dan tidak terverifikasi rujukannya. Paper ini memperkenalkan artefak pengetahuan **K-W01 (`03.01.01`: Struktur Karya Ilmiah dan Argumentasi)** dalam ekosistem *KIPP Triune Academic Commons* sebagai fondasi konseptual penulisan akademik. Menggabungkan anatomi struktur *Introduction, Methods, Results, and Discussion* (IMRaD) dan model argumentasi Toulmin (*Claim, Grounds, Warrant, Backing, Qualifier, Rebuttal*), artefak ini melatih mahasiswa membangun benang merah argumen sebelum memakai AI. Hasil uji keterbacaan awal (`U03`) dan *peer review* lintas tim (`PR #38`) menunjukkan bahwa pemisahan eksplisit antara klaim, bukti, dan pembenaran membantu pembaca mendeteksi lompatan logika, meskipun pengujian masih terbatas pada sampel kecil dan belum mengukur dampak penulisan makalah jangka panjang. Melalui alur kerja 25 menit berbasis *Triune Intelligence*, pembaca diajak memvalidasi satu bagian argumen tulisan mereka secara mandiri.
+
+**Kata Kunci:** struktur IMRaD, model argumentasi Toulmin, penulisan akademik berbantuan AI, integritas sitasi, *Triune Intelligence*.
+
+---
+
+## 1. Pendahuluan: Dilema Kefasihan Tanpa Argumen dan Target Pembelajaran {#sec-pendahuluan}
+
+### 1.1 Kontras Tulisan Fasih vs. Argumen Teruji (*Attention*)
+
+Perhatikan dua potongan paragraf pembuka berikut yang membahas efektivitas pembelajaran daring:
+
+> **Versi A (Keluaran AI Tanpa Kerangka Argumen):**  
+> *"Pembelajaran daring terbukti meningkatkan kemandirian belajar mahasiswa secara signifikan di era digital. Dengan fleksibilitas waktu dan akses materi yang luas, mahasiswa dapat mengatur ritme belajar mereka sendiri sehingga hasil akademik menjadi jauh lebih optimal."*
+
+> **Versi B (Struktur Argumen Terkendali):**  
+> *"Fleksibilitas jadwal pada pembelajaran daring berpotensi meningkatkan kemandirian belajar mahasiswa tingkat sarjana (`Claim`), sebagaimana ditunjukkan oleh peningkatan ketepatan waktu pengumpulan tugas pada mata kuliah berbasis proyek (`Grounds`). Dampak ini muncul karena kendali atas alokasi waktu mendorong regulasi diri (`Warrant`), namun hanya berlaku apabila tersedia umpan balik berkala dari pengajar (`Qualifier/Rebuttal`)."*
+
+Versi A terdengar meyakinkan, tetapi memuat klaim absolut tanpa bukti terukur maupun batas keberlakuan. Fenomena ini terjadi di tengah tingginya adopsi AI di kalangan mahasiswa: tinjauan sistematis Alsena et al. (2026, hlm. 112–117) terhadap 11 studi empiris nasional mencatat tingkat adopsi AI mencapai 89,7%–100%, dengan penggalian ide awal (hingga 80,25%) dan perbaikan tata bahasa (41,98%) sebagai fungsi yang paling dominan digunakan. Meskipun 90,6% mahasiswa menilai penggunaan AI tanpa penyuntingan tidak etis dan 96,9% menyadari risiko penurunan berpikir kritis, hanya 36% yang memperoleh dukungan pelatihan institusional untuk mengelola keluaran AI secara kritis (Alsena et al., 2026, hlm. 114–117).
+
+### 1.2 Target Kompetensi Operasional (*Target*)
+
+Artefak pengetahuan **K-W01 (`03.01.01`)** dirancang khusus bagi **mahasiswa sarjana tingkat awal hingga menengah (semester 2–6)** yang sedang menyusun laporan penelitian, makalah mata kuliah, atau proposal tugas akhir dengan prasyarat telah memiliki satu topik atau pertanyaan penelitian awal. Setelah mempelajari artefak ini dalam durasi **25–30 menit**, pembaca ditargetkan mampu menghasilkan tiga keluaran terukur:
+
+1. **Memetakan fungsi setiap bagian IMRaD** tanpa mencampuradukkan penyajian hasil objektif (*Results*) dengan penafsiran subjektif (*Discussion*).
+2. **Membedah minimal satu paragraf argumen** ke dalam komponen *Claim*, *Grounds*, *Warrant*, dan *Qualifier* sesuai model Toulmin.
+3. **Mendeteksi minimal dua miskonsepsi penulisan ilmiah** (klaim tanpa bukti dan kutipan tempelan tanpa sintesis) sebelum menggunakan alat bantu AI untuk penyuntingan bahasa.
+
+---
+
+## 2. Konteks Masalah dan Mengapa Cara Biasa Tidak Cukup (*Interest*) {#sec-konteks}
+
+### 2.1 Akar Masalah: Terbalik dalam Memulai Penulisan
+
+Berdasarkan hasil *discovery* awal terhadap kebutuhan mahasiswa dalam tema penulisan akademik (*AI for Academic Work*), hambatan utama bukan terletak pada kurangnya kosakata, melainkan **urutan kerja yang terbalik**. Banyak penulis pemula langsung membuka halaman kosong atau mengetik *prompt* umum seperti *"Buatkan pendahuluan tentang topik X"* sebelum menetapkan klaim utama dan bukti pendukungnya.
+
+Ketika proses dimulai dari generasi teks otomatis tanpa peta argumen, muncul tiga risiko akademik yang saling berkaitan:
+
+1. **Lompatan Logika (*Missing Warrant*):** Penulis menyajikan data atau kutipan, lalu langsung melompat ke kesimpulan tanpa menjelaskan prinsip atau alasan mengapa data tersebut sah mendukung klaim. Alsena et al. (2026, hlm. 116) menegaskan bahwa pendelegasian tahap penggalian ide dan perumusan konsep awal kepada AI berpotensi menggerus kemampuan mahasiswa dalam merumuskan masalah serta membangun argumen orisinal, meskipun tahap penulisan selanjutnya dikerjakan sendiri.
+2. **Kutipan Kosmetik dan Halusinasi Rujukan:** Referensi ditempelkan sekadar untuk memenuhi syarat jumlah pustaka, bahkan sering kali menggunakan nomor halaman atau klaim yang tidak pernah ada di sumber aslinya—risiko yang sejalan dengan kekhawatiran 84,4% mahasiswa terhadap plagiarisme tidak disengaja (Alsena et al., 2026, hlm. 114–115).
+3. **Disorientasi Struktur IMRaD:** Sebagaimana ditunjukkan oleh Sollaci & Pereira (2004, hlm. 364–367), format IMRaD berkembang dan mendominasi literatur ilmiah modern karena memisahkan secara tegas antara pertanyaan penelitian (*Introduction*), cara pengujian (*Methods*), temuan faktual (*Results*), dan makna temuan (*Discussion*). Mengabaikan batas antarbagian ini membuat pembaca sulit menilai validitas temuan.
+
+### 2.2 Perbandingan Pendekatan Penulisan
+
+| Dimensi | Cara Biasa (Menulis Bebas / *Prompt* AI Langsung) | Pendekatan Artefak K-W01 (IMRaD + Toulmin + *Triune Intelligence*) |
+|---|---|---|
+| **Titik Awal** | Langsung menghasilkan paragraf panjang dari judul umum. | Merumuskan *Claim*, *Grounds*, *Warrant*, dan *Qualifier* terlebih dahulu. |
+| **Peran Sumber Rujukan** | Dicari belakangan untuk membenarkan opini yang sudah ditulis. | Diverifikasi langsung pada teks primer sebelum klaim dikunci. |
+| **Peran AI** | Penulis utama yang menentukan isi dan kesimpulan. | Mitra penguji logika dan penyunting keterbacaan di bawah kendali manusia. |
+| **Keluaran Akhir** | Teks halus secara tata bahasa, tetapi rentan overklaim. | Kerangka argumen transparan yang siap diturunkan ke *outline* (`S-W01`). |
+
+---
+
+## 3. Memperkenalkan Artefak K-W01 sebagai Solusi (*Desire*) {#sec-solusi}
+
+### 3.1 Mekanisme Kerja dalam Ekosistem *Triune Intelligence*
+
+Artefak **`K-W01` (`03.01.01` — Struktur Karya Ilmiah dan Argumentasi)** berada pada tahap fondasi (*Knowledge / P0*) dalam alur belajar *AI for Academic Writing* (`LP-03`) pada repositori *KIPP Triune Academic Commons*. Artefak ini bekerja melalui sinergi tiga kecerdasan (*Triune Intelligence*):
+
+- **Kecerdasan Individu (*Human Reasoning*):** Penulis mempelajari anatomi IMRaD (Sollaci & Pereira, 2004), lima unsur argumen penelitian menurut Booth et al. (2008), serta enam komponen argumen Toulmin (2003). Penulis juga menelaah peta miskonsepsi umum agar mampu membedakan antara *warrant* (aturan/prinsip penghubung) dan *backing* (dukungan teoretis/empiris bagi aturan tersebut).
+- **Kecerdasan Kolektif (*Peer Review & User Testing*):** Kualitas modul diuji melalui mekanisme *Quality Gate* terbuka di GitHub, melibatkan pemeriksaan silang antar-penulis (`K-W01` dan `K-W02`) serta uji coba pembaca di luar tim.
+- **Kecerdasan Artifisial (*Controlled AI Copilot*):** AI dimanfaatkan secara terbatas untuk menguji kejelasan alur penjelasan konsep dan menyusun variasi latihan identifikasi argumen, sementara seluruh rujukan dan keputusan materi diverifikasi manusia.
+
+### 3.2 Bukti Pengujian dan Perbaikan Nyata
+
+Keandalan artefak `K-W01` bertumpu pada dua siklus verifikasi terdokumentasi di repositori proyek:
+
+1. **Uji Keterbacaan Pengguna (`U03`):** Pengujian terhadap mahasiswa di luar tim menunjukkan bahwa peserta dapat memetakan struktur IMRaD dengan baik, tetapi mengalami kesulitan membedakan *warrant* dan *backing* saat menganalisis paragraf pendek. Temuan ini ditindaklanjuti dengan memperjelas contoh kontras dan indikator jawaban pada bagian latihan `K-W01`.
+2. **Audit Lintas Tim (`PR #38` & `PR #41`):** Dalam proses *peer review* oleh Muhammad Rizqi Azhar pada `PR #38` (6 Desember 2026), ditemukan ketidaktepatan rentang halaman rujukan Sollaci & Pereira (2004) serta ketidaksinkronan status *YAML frontmatter* dengan `ARTIFACT_REGISTER.csv`. Perbaikan dilakukan dengan memverifikasi langsung halaman jurnal menjadi **`364–367`**, menyelaraskan metadata hingga lolos skrip validasi CI otomatis, serta melakukan *peer review* timbal balik pada artefak `K-W02` (`PR #41`).
+
+### 3.3 Transparansi Batasan dan *Trade-Off*
+
+Secara proporsional, artefak `K-W01` memiliki tiga batasan yang perlu diperhatikan pengguna:
+
+- **Fokus Konseptual (*Knowledge*):** Artefak ini membangun fondasi pemahaman struktur dan argumen, bukan alat otomatis pembuat draf lengkap; penerapannya memerlukan langkah lanjutan pada tutorial *outline* (`S-W01`) dan revisi paragraf (`S-W02`).
+- **Batas Sampel Pengujian:** Validasi pengguna saat ini masih terbatas pada skala kecil di lingkungan mahasiswa dengan teks latihan pendek, sehingga belum mengukur peningkatan kualitas publikasi jurnal dalam jangka panjang.
+- ***Trade-Off* Kecepatan vs. Ketelitian:** Menerapkan kerangka Toulmin dan verifikasi halaman primer membutuhkan waktu persiapan awal sekitar 15–20 menit lebih lama dibanding langsung memakai AI, tetapi mengurangi risiko revisi besar akibat argumen yang tidak berdasar.
+
+---
+
+## 4. Panduan Mulai Menggunakan Artefak dalam 25 Menit (*Action*) {#sec-action}
+
+Pembaca dapat langsung mempraktikkan artefak `K-W01` pada draf makalah atau proposal yang sedang dikerjakan melalui empat langkah operasional berikut:
+
+1. **Buka Artefak `K-W01` (Menit 0–5):**  
+   Akses berkas `topics/03-academic-writing/01-knowledge/03-01-01-k-w01.qmd` pada katalog portal *KIPP Triune Academic Commons* dan tinjau tabel pemetaan fungsi IMRaD serta skema komponen Toulmin.
+2. **Audit Satu Paragraf Argumen Anda (Menit 5–15):**  
+   Pilih satu paragraf inti dari bagian Pendahuluan atau Pembahasan tulisan Anda. Tandai secara eksplisit empat elemen: apa **Klaim** utamanya, apa **Bukti (*Grounds*)** yang dikutip, apa **Penghubung Logis (*Warrant*)** yang mengikat keduanya, dan apa **Batasan (*Qualifier*)** klaim tersebut.
+3. **Kerjakan Latihan Uji Pemahaman & Verifikasi Sumber (Menit 15–25):**  
+   Selesaikan dua soal latihan pada bagian akhir `K-W01` dan cocokkan dengan indikator jawaban benar. Selanjutnya, periksa satu sitasi pada paragraf Anda untuk memastikan nomor halaman dan klaimnya benar-benar tercantum dalam teks sumber primer.
+4. **Kirim Umpan Balik atau Lanjutkan ke `S-W01` (Pasca-Latihan):**  
+   Catat bagian mana yang masih membingungkan saat memetakan argumen, sampaikan masukan melalui kanal **GitHub Issues / Discussions** pada repositori resmi dengan merujuk ID **`K-W01` (`03.01.01`)**, lalu lanjutkan penyusunan kerangka tulisan ke artefak keterampilan **`S-W01` (`03.02.01`)**.
+
+---
+
+## 5. Penutup dan Refleksi Integritas AI {#sec-penutup}
+
+Penggunaan AI dalam penulisan ilmiah menuntut pergeseran peran mahasiswa dari sekadar pembuat teks menjadi auditor argumen. Artefak `K-W01` menunjukkan bahwa kerangka klasik seperti IMRaD dan model Toulmin tetap relevan—bahkan semakin krusial—sebagai pagar nalar agar AI tidak menghasilkan kefasihan semu. Pengalaman revisi sitasi dan validasi metadata pada `PR #38` juga menegaskan bahwa integritas akademik dibangun melalui ketelitian memeriksa sumber primer dan keterbukaan menerima koreksi sejawat.
+
+---
+
+## Daftar Pustaka {.unnumbered}
+
+- Alsena, S. D., Ameliya, N., Syarifuddin, M., & Maulana, A. N. (2026). Pemanfaatan artificial intelligence dalam mendukung aktivitas akademik mahasiswa: Tinjauan literatur sistematis. *Kajian Multidisiplin Ilmu (KAMI)*, 1(2), 107–119. https://doi.org/10.67429/kami.v1i02.57
+- Booth, W. C., Colomb, G. G., & Williams, J. M. (2008). *The Craft of Research* (3rd ed.). University of Chicago Press.
+- Sollaci, L. B., & Pereira, M. G. (2004). The introduction, methods, results, and discussion (IMRaD) structure: a fifty-year survey. *Journal of the Medical Library Association*, 92(3), 364–367.
+- Toulmin, S. E. (2003). *The Uses of Argument* (Updated ed.). Cambridge University Press.
+
+---
+
+## Catatan Atribusi AI {.unnumbered}
+
+- **Alat & Tujuan:** AI generatif (Gemini) digunakan untuk membantu menyusun struktur awal paper berbasis kerangka TAIDA, merumuskan variasi ilustrasi paragraf kontras pada Bagian 1.1, serta mengaudit kejelasan alur antarbagian.
+- **Keluaran yang Dipakai & Ditolak:** Kerangka penyajian lima tahap TAIDA dan tabel perbandingan pendekatan digunakan setelah disesuaikan dengan konteks `K-W01`; seluruh saran angka statistik atau nomor halaman rujukan yang tidak terverifikasi pada sumber primer ditolak sepenuhnya.
+- **Verifikasi Manusia:** Seluruh rujukan pustaka (termasuk data statistik dan DOI Alsena et al., 2026 serta rentang halaman Sollaci & Pereira, 2004, hlm. `364–367`), kronologi uji pengguna `U03`, serta detail revisi `PR #38` dan `PR #41` diverifikasi secara manual oleh penulis.
+
+---
+
+## Tabel Pemetaan TAIDA {.unnumbered}
+
+| Elemen TAIDA | Lokasi Bagian | Fungsi Pesan & Indikator Operasional |
+|---|---|---|
+| **Target** | Bagian 1.2 | Menetapkan sasaran mahasiswa S1 semester 2–6 (prasyarat topik awal) dengan 3 keluaran terukur dalam 25–30 menit: pemetaan IMRaD, pembedahan komponen Toulmin, dan deteksi 2 miskonsepsi. |
+| **Attention** | Bagian 1.1 | Menampilkan kontras langsung dua versi paragraf (keluaran AI tanpa kerangka vs. paragraf berstruktur *Claim–Grounds–Warrant–Qualifier*) serta paradoks adopsi AI tinggi (89,7%–100%) vs. pelatihan institusional rendah (36%) dari Alsena et al. (2026). |
+| **Interest** | Bagian 2.1–2.2 | Menjelaskan akar masalah urutan menulis terbalik, risiko pendelegasian konsep awal pada AI (Alsena et al., 2026) serta disorientasi IMRaD (Sollaci & Pereira, 2004), dilengkapi tabel perbandingan dua pendekatan. |
+| **Desire** | Bagian 3.1–3.3 | Memaparkan mekanisme *Triune Intelligence*, bukti nyata hasil uji `U03` dan audit `PR #38` (koreksi halaman `364–367` & lolos CI), serta batasan dan *trade-off* waktu secara proporsional. |
+| **Action** | Bagian 4 | Memberikan 4 langkah konkret berdurasi 25 menit (buka `03-01-01-k-w01.qmd`, audit 1 paragraf, kerjakan 2 latihan + cek 1 sitasi, serta kirim umpan balik via GitHub Issues/Discussions menuju `S-W01`). |
